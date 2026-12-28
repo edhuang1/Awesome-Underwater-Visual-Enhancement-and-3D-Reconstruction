@@ -21,6 +21,7 @@ If you find this list or our survey useful for your research, please consider [c
 - **2026-06**: Our survey is published (open access) in *Artificial Intelligence Review* — [read it here](https://doi.org/10.1007/s10462-026-11597-4).
 - **2026-07**: This repository is launched. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - **2026-07**: Added 57 works from 2025–2026, including ECCV 2026 (Wat3R, AquaStereo, PCD), NeurIPS 2025 (Plenodium), ICLR 2026, and a wave of opti-acoustic SLAM and underwater Gaussian Splatting papers. The list now covers 245 entries.
+- **2026-12**: Triaged and added 29 works from late 2026 scans, including SIGGRAPH Asia 2026 (OceanXL, Geometry beneath the Waves) and IROS 2026 (SVIn+), bringing the list to 274 entries.
 
 ## Taxonomy
 
@@ -63,6 +64,8 @@ Prior and concurrent surveys on underwater enhancement, SLAM, and neural renderi
 
 | Year | Venue | Paper | Links | Note |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | Physics-Shaped, Not Physical: Auditing Physics-Guided Underwater Image Restoration | [Paper](https://arxiv.org/abs/2610.19763) | - |
+| 2026 | arXiv | Systematic Evaluation of Underwater Image Reconstruction | [Paper](https://arxiv.org/abs/2608.11425) | PGC-AUC |
 | 2026 | TETCI | A Comprehensive Survey on Underwater Image Enhancement Based on Deep Learning | [Paper](https://arxiv.org/abs/2405.19684) | - |
 | 2026 | arXiv | Underwater imaging without color distortions requires RAW capture | [Paper](https://arxiv.org/abs/2603.20823) | - |
 | 2025 | arXiv | Underwater Image Enhancement using Generative Adversarial Networks: A Survey | [Paper](https://arxiv.org/abs/2501.06273) | GAN-UIE Survey |
@@ -82,6 +85,8 @@ Statistical contrast methods, image-formation-model (IFM) priors, Retinex varian
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | Computational imaging through turbid, bubbly and flowing water near the telescope | [Paper](https://arxiv.org/abs/2610.32646) | - |
+| 2026 | arXiv | Underwater Color Restoration with Vanishing Uncertainty | [Paper](https://arxiv.org/abs/2608.15598) | - |
 | 2026 | arXiv | A Dual-Branch Collaborative Framework for Joint Optimization of Underwater Image Enhancement and Object Detection | [Paper](https://arxiv.org/abs/2606.15857) | - |
 | 2026 | CVPR-W | Single View Seafloor Recovery from Imaging Sonar via Differentiable Rendering | [Paper](https://arxiv.org/abs/2605.24195) | - |
 | 2024 | TCSVT | Underwater Image Enhancement via Weighted Wavelet Visual Perception Fusion | [Paper](https://doi.org/10.1109/TCSVT.2023.3299314) / [Code](https://github.com/Li-Chongyi/WWPF_code) | WWPF |
@@ -113,6 +118,10 @@ Statistical contrast methods, image-formation-model (IFM) priors, Retinex varian
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | Multi-level Constrained Learning for Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2610.39183) / [Code](https://github.com/Wangtao-Bao/MCL-UIE) | MCL-UIE |
+| 2026 | arXiv | PIC-UIE: Predicting Image-Adaptive Corrections for Lightweight Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2609.33318) / [Code](https://github.com/cunhaozhu/PIC-UIE) | PIC-UIE |
+| 2026 | arXiv | CoRe-UIE: Rethinking Coexisting and Region-wise Degradation for Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2608.08965) | CoRe-UIE |
+| 2026 | arXiv | Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control | [Paper](https://arxiv.org/abs/2608.08661) | PROTEUS |
 | 2026 | arXiv | DY-LUT: Depth-Aware YCbCr Lookup Tables for Real-Time Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2607.22801) | DY-LUT |
 | 2026 | ICME | Real-Time Underwater Image Enhancement via Frequency-Guided Dual-Path Attention | [Paper](https://arxiv.org/abs/2606.30314) / [Code](https://github.com/LethyZhang/FGDPA) | FGDPA |
 | 2026 | ICIP | An Attention-Enhanced Network with Joint Dehazing and Retinex-Based Enhancement for Underwater Images | [Paper](https://arxiv.org/abs/2605.14677) | ADR |
@@ -170,12 +179,14 @@ Statistical contrast methods, image-formation-model (IFM) priors, Retinex varian
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | DORIS: Polarization Aware Multimodal Degradation Perception for Underwater Image Restoration | [Paper](https://arxiv.org/abs/2610.17991) | DORIS |
 | 2026 | arXiv | Style-Decoupled Adaptive Routing Network for Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2604.12257) / [Code](https://github.com/WHU-USI3DV/SDAR-Net) | SDAR-Net |
 | 2026 | AAAI | Empowering Semantic-Sensitive Underwater Image Enhancement with VLM | [Paper](https://arxiv.org/abs/2603.12773) | - |
 | 2026 | arXiv | Retinex Meets Language: A Physics-Semantics-Guided Underwater Image Enhancement Network | [Paper](https://arxiv.org/abs/2603.07076) | PSG-UIENet |
 | 2025 | WACV | Phaseformer: Phase-based Attention Mechanism for Underwater Image Restoration and Beyond | [Paper](https://arxiv.org/abs/2412.01456) / [Code](https://github.com/Mdraqibkhan/Phaseformer) | Phaseformer |
 | 2025 | WACV | USWformer: Efficient Sparse Wavelet Transformer for Underwater Image Enhancement | [Paper](https://openaccess.thecvf.com/content/WACV2025/papers/Mishra_USWformer_Efficient_Sparse_Wavelet_Transformer_for_Underwater_Image_Enhancement_WACV_2025_paper.pdf) | USWformer |
 | 2025 | JOE | UIE-SFIFormer: Underwater Image Enhancement Based on Physical-Guided Spatial-Frequency Interaction Transformer | [Paper](https://ieeexplore.ieee.org/document/10805568/) | UIE-SFIFormer |
+| 2024 | IROS | Dynamic SpectraFormer for Ultra-High-Definition Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2608.18662) | Dynamic SpectraFormer |
 | 2024 | WACV | Spectroformer: Multi-Domain Query Cascaded Transformer Network for Underwater Image Enhancement | [Paper](https://openaccess.thecvf.com/content/WACV2024/html/Khan_Spectroformer_Multi-Domain_Query_Cascaded_Transformer_Network_for_Underwater_Image_Enhancement_WACV_2024_paper.html) / [Code](https://github.com/Mdraqibkhan/Spectroformer) | Spectroformer |
 | 2024 | ICASSP | X-CAUNET: Cross-Color Channel Attention with Underwater Image-Enhancing Transformer | [Paper](https://ieeexplore.ieee.org/document/10445832/) / [Code](https://github.com/Alik033/X-CAUNET) | X-CAUNet |
 | 2024 | IEEE RAM | WaterFormer: A Global-Local Transformer for Underwater Image Enhancement With Environment Adaptor | [Paper](https://ieeexplore.ieee.org/document/10415308/) | WaterFormer |
@@ -190,6 +201,7 @@ Statistical contrast methods, image-formation-model (IFM) priors, Retinex varian
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | State-Isolated Vision Mamba via Update-Tendency Routing for Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2610.13720) / [Code](https://github.com/kkoucy/IsoMamba) | IsoMamba |
 | 2026 | AAAI | Bayesian Neural Networks for One-to-Many Mapping in Image Enhancement | [Paper](https://arxiv.org/abs/2501.14265) / [Code](https://github.com/BinCVER/BEM) | BEM |
 | 2026 | AAAI | PGMamba: A Physical Model-Guided Global Mamba for Underwater Image Enhancement | [Paper](https://doi.org/10.1609/aaai.v40i11.37895) | PGMamba |
 | 2026 | AAAI-W | Hero-Mamba: Mamba-based Dual Domain Learning for Underwater Image Enhancement | [Paper](https://arxiv.org/abs/2604.16266) | Hero-Mamba |
@@ -209,6 +221,7 @@ Statistical contrast methods, image-formation-model (IFM) priors, Retinex varian
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | arXiv | Rethinking Underwater Image Enhancement: Learning through Text-Guided Degradation Curriculum | [Paper](https://arxiv.org/abs/2610.29569) | - |
 | 2026 | JOE | WaterDiff: Mamba-Based Latent Diffusion Model for Underwater Image Enhancement | [Paper](https://doi.org/10.1109/JOE.2026.3674692) / [Code](https://github.com/Guan-MS/WaterDiff) | WaterDiff |
 | 2026 | arXiv | RQUL-UIE: Revitalizing Quality-Unstable Labels for Underwater Image Enhancement via In-Dataset Self-Supervision | [Paper](https://arxiv.org/abs/2606.06176) / [Code](https://github.com/Haru2022/RQUL-UIE) | RQUL-UIE |
 | 2026 | arXiv | WaterGen: Decoupling Scene and Medium in Underwater Image Generation | [Paper](https://arxiv.org/abs/2606.31147) / [Code](https://github.com/jiayi-wu-umd/WaterGen) | WaterGen |
@@ -248,6 +261,16 @@ Photogrammetry pipelines and SLAM systems, including refraction-aware geometry f
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | IROS | SVIn+: Multi-Modal Framework for Robust Underwater State Estimation using 3D Sonar, Visual-Inertial, Water-Pressure, and DVL | [Paper](https://arxiv.org/abs/2610.36454) / [Code](https://github.com/cmburgul/SVIn-Plus) / [Project](https://cmburgul.github.io/projects/svin+/) | SVIn+ |
+| 2026 | ICRA-W | Benchmarking 3D Reconstruction for Under-Ice Robotic Perception in Arctic Environments | [Paper](https://arxiv.org/abs/2610.19097) | - |
+| 2026 | arXiv | Image-Space Refraction Correction for Underwater 3D Reconstruction: Warping Flat-Port Views into Pinhole Perspective | [Paper](https://arxiv.org/abs/2610.07788) | - |
+| 2026 | arXiv | SURGE: Sonar-fUsed Reconstruction and localization via image-gated Graph Estimation | [Paper](https://arxiv.org/abs/2610.07472) | SURGE |
+| 2026 | arXiv | Towards Effective Visual-Inertial SLAM with Passive-Only Sensors for Low-Cost Autonomous Underwater Vehicles | [Paper](https://arxiv.org/abs/2609.21015) | - |
+| 2026 | arXiv | SOL-SLAM: Inverse Compositional Gauss-Newton Direct Registration for Fast Sonar-Only Local SLAM | [Paper](https://arxiv.org/abs/2609.18893) | SOL-SLAM |
+| 2026 | arXiv | Adapting Vision Foundation Models to Acoustics for Pose-Free 3D Sonar Reconstruction | [Paper](https://arxiv.org/abs/2609.06261) | - |
+| 2026 | arXiv | Geometry-Driven Opti-Acoustic Co-Registration and View-Invariant Reflectivity Mapping for Side-Scan Sonar | [Paper](https://arxiv.org/abs/2608.23479) | - |
+| 2026 | arXiv | AquaFlow: A Monocular Gaussian Splatting SLAM for Underwater Streaming Reconstruction | [Paper](https://arxiv.org/abs/2608.22906) | AquaFlow |
+| 2026 | arXiv | Swimm3R: Splatting with Medium-aware SfM for Underwater 3D Reconstruction | [Paper](https://arxiv.org/abs/2608.00950) / [Project](https://mnseong.github.io/swimm3r.github.io/) | Swimm3R |
 | 2026 | arXiv | WaterSplat-SLAM: Photorealistic Monocular SLAM in Underwater Environment | [Paper](https://arxiv.org/abs/2604.04642) | WaterSplat-SLAM |
 | 2026 | arXiv | WAT3R: Feedforward Underwater 3D Reconstruction | [Paper](https://arxiv.org/abs/2607.21023) / [Project](https://xujiayi777.github.io/WAT3R.github.io/) | WAT3R |
 | 2026 | ECCV | Wat3R: Underwater 3D Geometry Learning without Annotations | [Paper](https://arxiv.org/abs/2607.08772) / [Code](https://github.com/LSXI7/Wat3R) | Wat3R |
@@ -306,11 +329,17 @@ NeRF methods that model the water column / participating medium inside volume re
 
 | Year | Venue | Paper | Links | Name |
 |------|-------|-------|-------|------|
+| 2026 | SIGGRAPH Asia | OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning | [Paper](https://arxiv.org/abs/2609.29985) / [Code](https://github.com/WangHaoran16/OceanXL-Large-scale-Underwater-3D-Gaussian-Splatting-via-Block-Partitioning-and-Adaptive-Pruning) / [Project](https://wanghaoran16.github.io/OceanXL-Large-scale-Underwater-3D-Gaussian-Splatting/) | OceanXL |
+| 2026 | SIGGRAPH Asia Poster | Geometry beneath the Waves: Dense Priors for Sparse-View Underwater 3D Gaussian Splatting | [Paper](https://arxiv.org/abs/2609.18737) | - |
+| 2026 | arXiv | PUGS: Physics-Guided Uncertainty Modeling for Underwater Dynamic 3D Gaussian Splatting | [Paper](https://arxiv.org/abs/2610.17936) | PUGS |
+| 2026 | arXiv | 3D-USE: From Image-Level to Scene-Level Underwater Enhancement | [Paper](https://arxiv.org/abs/2608.28020) / [Code](https://github.com/bilityniu/3D-USE) / [Project](https://bilityniu.github.io/3D-USE/) | 3D-USE |
+| 2026 | arXiv | Gaussian Splatting Underwater: A Controlled Cross-Regime Study | [Paper](https://arxiv.org/abs/2608.25483) / [Code](https://github.com/olayasturias/uw3dgs) | - |
+| 2026 | arXiv | NemoSplat: Feed-Forward 4D Gaussian Splatting for Media-Aware Underwater Reconstruction | [Paper](https://arxiv.org/abs/2608.22888) / [Project](https://nemosplat.hkustvgd.com) | NemoSplat |
 | 2026 | TIP | 3D-UIR: 3D Gaussian for Underwater 3D Scene Reconstruction via Physics Based Appearance-Medium Decoupling | [Paper](https://arxiv.org/abs/2505.21238) / [Project](https://bilityniu.github.io/3D-UIR/) | 3D-UIR |
 | 2026 | AAAI | OceanSplat: Object-aware Gaussian Splatting with Trinocular View Consistency for Underwater Scene Reconstruction | [Paper](https://arxiv.org/abs/2601.04984) / [Project](https://oceansplat.github.io) | OceanSplat |
 | 2026 | arXiv | ReefMapGS: Enabling Large-Scale Underwater Reconstruction by Closing the Loop Between Multimodal SLAM and Gaussian Splatting | [Paper](https://arxiv.org/abs/2604.11992) | ReefMapGS |
 | 2026 | arXiv | Ocean4D: Generative Underwater 4D Reconstruction via Medium-Aware Video Diffusion | [Paper](https://arxiv.org/abs/2606.23298) | Ocean4D |
-| 2026 | arXiv | WaterClear-GS: Optical-Aware Gaussian Splatting for Underwater Reconstruction and Restoration | [Paper](https://arxiv.org/abs/2601.19753) / [Project](https://buaaxrzhang.github.io/WaterClear-GS/) | WaterClear-GS |
+| 2026 | arXiv | WaterClear-GS: Optical-Aware Gaussian Splatting for Underwater Reconstruction and Restoration | [Paper](https://arxiv.org/abs/2601.19753) / [Project](https://sherii888.github.io/WaterClear-GS/) | WaterClear-GS |
 | 2026 | arXiv | Underwater360: Reconstructing Underwater Scenes from Panoramic Images with Omnidirectional Gaussian Splatting | [Paper](https://arxiv.org/abs/2605.26447) / [Code](https://github.com/SwcK423/Underwater360) | Underwater360 |
 | 2026 | arXiv | NAS-GS: Noise-Aware Sonar Gaussian Splatting | [Paper](https://arxiv.org/abs/2601.06285) / [Code](https://github.com/SenseRoboticsLab/NAS-GS) / [Project](https://senseroboticslab.github.io/NAS-GS-Page/) | NAS-GS |
 | 2026 | ICLR | Uncertainty-Aware 3D Reconstruction for Dynamic Underwater Scenes | [Paper](https://openreview.net/forum?id=96DTvuYq4h) | UDF |
@@ -340,6 +369,7 @@ NeRF methods that model the water column / participating medium inside volume re
 
 | Year | Name | Description | Links |
 |------|------|-------------|-------|
+| 2026 | **π-SUB** | physics-informed synthetic UIE benchmark spanning all ten Jerlov water types with depth-dependent irradiance and bio-optical scattering | [Paper](https://arxiv.org/abs/2608.10589) / [Project](https://huggingface.co/datasets/rajinimakam/pi-SUB) |
 | 2026 | **BALTIC** | controlled 13-dataset air/underwater benchmark over lighting, motion and medium, with an air-image cross-domain strategy that stabilizes underwater SfM/NeRF/3DGS | [Paper](https://arxiv.org/abs/2604.19133) |
 | 2026 | **M3D-Stereo** | 7,904 lab-captured stereo pairs with pixel-aligned clear ground truth across underwater scatter, haze, and low-light media at six graded severity levels | [Paper](https://arxiv.org/abs/2604.12917) / [Project](https://huggingface.co/datasets/M3D-Stereo/M3D-Stereo) |
 | 2026 | **UEOF** | first synthetic underwater event-camera optical-flow benchmark, built from physically-based ray-traced RGBD sequences with dense ground-truth flow, depth and camera motion | [Paper](https://arxiv.org/abs/2601.10054) / [Code](https://github.com/robotic-vision-lab/UEOF-A-Benchmark-Dataset-for-Underwater-Event-Based-Optical-Flow) / [Project](https://robotic-vision-lab.github.io/ueof/) |
@@ -384,10 +414,6 @@ Full-reference (PSNR/SSIM/LPIPS), general no-reference (NIQE/BRISQUE/MUSIQ), and
 | 2013 | SPL | Making a "Completely Blind" Image Quality Analyzer | [Paper](https://ieeexplore.ieee.org/document/6353522/) | NIQE |
 | 2012 | TIP | No-Reference Image Quality Assessment in the Spatial Domain | [Paper](https://doi.org/10.1109/TIP.2012.2214050) | BRISQUE |
 | 2004 | TIP | Image Quality Assessment: From Error Visibility to Structural Similarity | [Paper](https://doi.org/10.1109/TIP.2003.819861) / [Project](https://ece.uwaterloo.ca/~z70wang/publications/ssim.html) | SSIM |
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=edhuang1/Awesome-Underwater-Visual-Enhancement-and-3D-Reconstruction&type=Date)](https://star-history.com/#edhuang1/Awesome-Underwater-Visual-Enhancement-and-3D-Reconstruction&Date)
 
 ## Related Awesome Lists
 
