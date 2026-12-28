@@ -23,16 +23,20 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # Publishers bot-block automated requests, so 403/429 are accepted
-          # rather than treated as failures. Two publisher hosts fail regardless
-          # and are excluded outright, since flagging them every run trains
-          # maintainers to ignore the issue: Elsevier answers CI IPs with 400
-          # and the AAAI servers negotiate HTTP/2 incorrectly. Both were
-          # verified by hand to resolve in a browser.
+          # rather than treated as failures. Three publisher groups fail
+          # regardless and are excluded outright, since flagging them every run
+          # trains maintainers to ignore the issue: Elsevier answers CI IPs with
+          # 400, Springer Nature challenges CI IPs with 503, and the AAAI
+          # servers negotiate HTTP/2 incorrectly. All were verified by hand to
+          # resolve in a browser.
           args: >-
             --no-progress
             --accept 200,202,206,403,429
             --exclude-path .github
             --exclude 'sciencedirect\.com'
+            --exclude 'link\.springer\.com'
+            --exclude 'nature\.com'
+            --exclude 'doi\.org/10\.(1007|1155)'
             --exclude 'ojs\.aaai\.org'
             --exclude 'doi\.org/10\.1609'
             --max-concurrency 4
